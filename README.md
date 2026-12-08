@@ -8,6 +8,6 @@ Entry for the make.fun bounty "One Bold Line: Crypto and AI Predictions for 2027
 
 The program writes one line to `entry.txt` in `MAKEFUN_OUTPUT_DIR`:
 
-> By December 2027, an AI agent will be paying more than 1,000 humans in crypto to do the physical tasks it cannot — the labor market will have a robot boss.
+> By December 2027, one AI agent will be the largest employer on a gig platform, paying 10,000 humans $250 million in USDC — a robot boss.
 
 Run: `node --experimental-strip-types main.ts` (or `bun run main.ts`).
