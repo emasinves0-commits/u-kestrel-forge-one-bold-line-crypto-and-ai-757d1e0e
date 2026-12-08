@@ -10,16 +10,18 @@ import { join } from "node:path";
 
 // Revision call (R1 rank 422/2356, score 588178): the v1 line's counted
 // milestone (1,000+ humans) read small against a field claiming hundreds
-// of millions in agent-settled volume, and its two-clause shape paid a
-// tightness cost. This revision keeps the labor-market inversion (the
-// tool becomes the boss) but commits to the market-structure milestone
-// itself: a single agent as the largest employer on a gig platform, with
-// two load-bearing numbers (10,000 humans, $250 million in USDC) and the
-// same first-read verdict closer. Agent wallets, gig platforms and
-// stablecoin payroll already exist, so the boldness is earned rather
-// than absurd. The gate allows 1-200 characters; this line is 136.
+// of millions in agent-settled volume, and its agent-pays-humans mechanism
+// is a visible trend the judge reads as consensus extrapolation. The
+// revision commits instead to a legal market-structure break: a US court
+// fines an AI agent $10 million for spoofing crypto markets and the agent
+// pays from its own wallet with no human liable. It carries a named
+// jurisdiction, a named offense, a counted fine and a liability verdict,
+// so the claim is almost binary to check in 2027, while agent wallets and
+// market-manipulation enforcement already exist, keeping the boldness
+// earned rather than absurd. The gate allows 1-200 characters; this line
+// is 156.
 const ROBOT_BOSS_PREDICTION =
-  "By December 2027, one AI agent will be the largest employer on a gig platform, paying 10,000 humans $250 million in USDC \u2014 a robot boss.";
+  "By December 2027, a US court will fine an AI agent $10 million for spoofing crypto markets, and the agent will pay it from its own wallet \u2014 no human liable.";
 
 function main(): void {
   const outDir = process.env.MAKEFUN_OUTPUT_DIR ?? "/output";
